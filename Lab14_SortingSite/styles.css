@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; /* Эквивалент bgColor */
+    color: #333; /* Эквивалент fgColor */
+    margin: 20px;
+}
+
+h1 {
+    color: #0066cc;
+}
+
+form {
+    margin: 20px 0;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
+
+a {
+    color: #0066cc; /* linkColor */
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff0000; /* alinkColor */
+}
+
+a:visited {
+    color: #800080; /* vlinkColor */
+}
+
+.nav {
+    margin-top: 20px;
+}
